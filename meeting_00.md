@@ -43,7 +43,8 @@ Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
   - _Smartphone Application ..._ by Theodor Winter
 
 ### Pending
-* [ ] grant Prof. Mehta access to infrastructure tools (thewesch github, trello)
-* [ ] order VM
-* [ ] setup Github organization with private repos for development
+* [x] grant Prof. Mehta access to infrastructure tools (thewesch github, trello)
+* [x] order VM
+* [x] setup Github organization with private repos for development
 * [ ] check Prof. Mehta's info page about BAs
+* [ ] setup project management infrastructure
