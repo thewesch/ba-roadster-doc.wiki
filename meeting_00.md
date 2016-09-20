@@ -38,6 +38,7 @@ Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 ### Findings
 * room reserved: Friday, September 23rd, 08:00 - 18:00 in room 1.275
 * Prof. Mehta does not want to participate on Slack communications
+* example BAs: "GPU Parallelisierung" (Robin Bader, Philipp Meier) & "Smartphone Application ..." (Theodor Winter)
 
 ### Pending
 * [ ] grant Prof. Mehta access to infrastructure tools (thewesch github, trello)
