@@ -1,3 +1,5 @@
+= Phases and Iterations
+
 The duration for a normal iteration is 2 weeks. A short iteration (like the 3rd one of elaboration, and transition itself) is only one week.
 The following table describes all project phases and milestones.
 
