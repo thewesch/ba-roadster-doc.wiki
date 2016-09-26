@@ -24,7 +24,7 @@ Date: September 27th, 2016
   - Do Requirements as such even exist or only in the form of Use Cases? 
 
 ## Goals
-* translate German network architecture labels to English
+* translate German network architecture labels to English (#2)
 * plan protocols
 * finish documenting initial situation
 * finish polishing and integrating requirements into documentation
