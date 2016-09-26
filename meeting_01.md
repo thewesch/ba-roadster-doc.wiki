@@ -16,6 +16,7 @@ Date: September 27th, 2016
 * [ ] Roadster WebUI
 
 ## Agenda
+* phase planning
 * Risks: level of detail?
 * Review of documentation outlines
 
