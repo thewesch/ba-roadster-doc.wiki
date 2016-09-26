@@ -34,3 +34,5 @@ the delay is in days given. One day fits 8 hours.
 |7	|managing multiple Projects (at least one per repo) on Github too painful	|4	|1              |setup project structure in the elaboration phase |partial solution: CodeTree\\        can't be used for private repos like roadster itself\\complete solution: using a single Project which just has cards that link to issues from other repos. \\        linking to "foreign" issues is additional effort\\        should be straight forward using Github syntax (org/repo#42 or maybe even repo#42 within same org)\\//delay: 1 day
 |8	|Loss of a team member								|2	|3		|Enter known absences in the meeting minutes. |In a prolonged outage move milestones and if necessary change the project scope.\\//delay: 1-5 days
 |9	|Failure to achieve the defined task in time					|1	|4		|Continuous monitoring whether we are on schedule and whether all requirements are met.	|Meeting convened as we still can transpose a large part of the required tasks within the prescribed period.\\//delay: 1-5 days
+
+{{https://github.com/thewesch/ba-roadster-doc/blob/master/img/riskmatrix.png|riskmatrix}}
