@@ -5,17 +5,17 @@ The following table describes all project phases and milestones.
 
 
 |=Iteration			|=Description						|=End
-|Inception 1			|Project structure, requirements, risk analysis		|SW02
+|Inception 1			|Project structure, requirements, risk analysis		|SW01
 |MS01 - Projectplan		|Date			25.09.2016
 |				|Description		Finished inception iteration
 |				|Work products:		* Work description
 |				|			* Project plan
 |				|			* risiko management
 |
-|Elaboration 1			|Brief use cases,  project management, 			|SW04
+|Elaboration 1			|Brief use cases,  project management, 			|SW03
 |				|requirement specification, multi node planning
 |
-|Elaboration 2			|multi node prototyp, HA planning			|SW06
+|Elaboration 2			|multi node prototyp, HA planning			|SW05
 |
 |MS02 - Concept			|Date			12.11.2016
 |				|Description		concept for the construction pha|se planned
@@ -23,9 +23,10 @@ The following table describes all project phases and milestones.
 |				|			multi node planning
 |
 |
-|Elaboration 3			|HA prototyp						|SW07
+|Elaboration 3			|HA prototyp						|SW06
 |
-|Construction 1			|							|SW9
-|Construction 2			|							|SW11
-|Construction 3			|finish coding, testing					|SW13
-|Transition 1			|finish documentation (poster, burn cd)			|SW14
+|Construction 1			|							|SW8
+|Construction 2			|							|SW10
+|Construction 3			|finish coding, testing					|SW12
+|Transition 1			|finish documentation (poster, burn cd)			|SW13
+|Reserve 1			|			|SW14
