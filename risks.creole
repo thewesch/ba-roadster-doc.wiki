@@ -1,28 +1,28 @@
 = Risks
 
-There were X risks are identified after the end of the inception phase. the risks has total damage of xxx hours. the total damaged hours multiplied with the propapility
-of admissino get an total hours of xx. the weighted damage hours are included in the project planning.
+There were X risks that have been identified by the end of the Inception phase. The risks have a total damage of xxx hours. The total damaged hours multiplied with the probability
+of admission get a total of xx hours. The weighted damage hours are included in the project planning.
 
 == Handling Risks
 
-Due to the nature of the risks, it is only natural that this change in the course of a project.
-To meet these changing requirements, the risk table is checked regularly.
-In regularly scheduled Weekly standup meeting these risks are therefore checked in each case.
-It is possible that changes to existing risks. This usually means that either the likelihood or the unweighted damage must be quickly adapted.
-Moreover, it can happen that a risk can be eliminated completely or a completely new risk occurs. All these points need to be discussed in the team and tracked accordingly.
+Due to the nature of the risks, it is only natural they change during the course of a project.
+To mitigate this, the risks are checked regularly (in weekly meetings) using the table below.
+
+Changes to existing risks are possible. This usually means that either the likelihood or the unweighted damage must be adapted immediately.
+Moreover, it's possible for a risk to be completely ruled out, or that a new risk arises. All these points need to be discussed in the team and tracked accordingly.
 
 
 === Listed Risks
 
 |= P=probability	|=D=damage potential
-|(1) Not likely		|(1) Insignificant
+|(1) Unlikely		|(1) Insignificant
 |(2) Very rare		|(2) Low
-|(3) Rare		|(3) Significantly
-|(4) possible		|(4) Critical
+|(3) Rare		|(3) Significant
+|(4) Possible		|(4) Critical
 |(5) Common		|(5) Project Threatening
 
 
-the delay is in days given. One day fits 8 hours.
+The delay is specified in days. One day equals 16 man-hours.
 
 |=Id	|=risk										|=P	|=D		|=prevention						|=measures at entry
 |1	|Roadster requires different ZMQ contexts					|1	|3              |not possible with CZTop because CZMQ hides contexts |extract and run affected ZMQ sockets in their own process\\//delay: 1-2 days
