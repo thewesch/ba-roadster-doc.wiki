@@ -27,7 +27,7 @@ the delay is in days given. One day fits 8 hours.
 |=Id	|=risk										|=P	|=D		|=prevention						|=measures at entry
 |1	|Roadster requires different ZMQ contexts					|1	|3              |not possible with CZTop because CZMQ hides contexts |extract and run affected ZMQ sockets in their own process\\//delay: 1-2 days
 |2	|wrong protocols chosen / protocol design flaw					|3	|5              |architecture reviews, prototypes |fix (reevaluate, reengineer, redesign) \\//delay: 8-12 days
-|3	|CHP/BSTar (if these are needed) difficult to implement as reusable code	|2	|4              |prototypes | nice solution:  build more iteratively, step by step\\//delay: 2-4 days\\dirty solution: customized solution built right into Roadster, not as a public gem\\//delay: 1-2 days
+|3	|CHP/BSTar (if these are needed) difficult to implement as reusable code	|2	|4              |prototypes | nice solution:  build more iteratively, step by step\\//delay: 2-4 days//\\dirty solution: customized solution built right into Roadster, not as a public gem\\//delay: 1-2 days
 |4	|CZTop design flaws/limitations							|2	|2              |check functionality in the elaboration phase |adapt CZtop \\//delay: 1-2 days
 |5	|CZMQ changes API								|1	|3              |check requirements in the elaboration phase |adapt CZTop, change CZTop adapter in Roadster\\//delay: 1-2 days
 |6	|wrong time estimations								|4	|3              |use time to start well and define clear milestones |If possible, changing the duration of the individual project phases. Otherwise compromising on features\\//delay: 4-5 days
