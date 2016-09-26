@@ -1,4 +1,18 @@
-=== Risks
+= Risks
+
+There were X risks are identified after the end of the inception phase. the risks has total damage of xxx hours. the total damaged hours multiplied with the propapility
+of admissino get an total hours of xx. the weighted damage hours are included in the project planning.
+
+== Handling Risks
+
+Due to the nature of the risks, it is only natural that this change in the course of a project.
+To meet these changing requirements, the risk table is checked regularly.
+In regularly scheduled Weekly standup meeting these risks are therefore checked in each case.
+It is possible that changes to existing risks. This usually means that either the likelihood or the unweighted damage must be quickly adapted.
+Moreover, it can happen that a risk can be eliminated completely or a completely new risk occurs. All these points need to be discussed in the team and tracked accordingly.
+
+
+=== Listed Risks
 
 |= P=probability	|=D=damage potential
 |(1) Not likely		|(1) Insignificant
