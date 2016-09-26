@@ -21,6 +21,7 @@ Date: September 27th, 2016
 * Review of documentation outlines
   - Is Scope what we agreed upon back in May?
   - Do Requirements go into Context or into their own chapter?
+  - Do Requirements as such even exist or only in the form of Use Cases? 
 
 ## Goals
 * translate German network architecture labels to English
