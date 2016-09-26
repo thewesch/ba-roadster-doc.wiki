@@ -1,0 +1,34 @@
+# Meeting #1
+Date: September 27th, 2016
+
+## Progress
+* [x] Roadster example app with more architecture documentation (thanks to Andy)
+* [x] Gather exact requirements
+  - [ ] polish and integrate into documentation
+* [ ] Document initial situation
+  - [ ] what's Roadster, its goals, its architecture, ...
+  - [x] diagrams of Roadster
+* [x] Roadster test suite running
+* [x] Risk analysis
+* [x] phase-wise Gantt charts
+
+## Problems
+* [ ] Roadster WebUI
+
+## Agenda
+* Risks: level of detail?
+* Review of documentation outlines
+
+## Goals
+* translate German network architecture labels to English
+* plan protocols
+* finish documenting initial situation
+* finish polishing and integrating requirements into documentation
+
+## Meeting Minutes
+
+Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
+
+### Findings
+
+### Pending
