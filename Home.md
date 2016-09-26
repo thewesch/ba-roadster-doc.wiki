@@ -5,3 +5,4 @@ This repository is used for the bachelor thesis documentation, and managing issu
 ## Meeting Minutes
 * ([Template](agenda_template))
 * [Kickoff meeting](meeting_00)
+* [Meeting #1](meeting_01)
