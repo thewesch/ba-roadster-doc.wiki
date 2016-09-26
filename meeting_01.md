@@ -13,6 +13,7 @@ Date: September 27th, 2016
 * [x] phase-wise Gantt charts
 
 ## Problems
+* [x] project management infrastructure
 * [ ] Roadster WebUI
 
 ## Agenda
