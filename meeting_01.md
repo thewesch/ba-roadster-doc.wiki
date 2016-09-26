@@ -19,6 +19,8 @@ Date: September 27th, 2016
 * phase planning
 * Risks: level of detail?
 * Review of documentation outlines
+  - Is Scope what we agreed upon back in May?
+  - Do Requirements go into Context or into their own chapter?
 
 ## Goals
 * translate German network architecture labels to English
