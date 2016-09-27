@@ -21,6 +21,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * ([Template](agenda_template))
 * [Kickoff meeting](meeting_00)
 * [Meeting #1](meeting_01)
+* [Meeting #2](meeting_02)
 
 ## Project Management
 
