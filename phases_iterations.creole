@@ -6,11 +6,11 @@ The following table describes all project phases and milestones.
 
 |=Iteration|=Description|=Work Products|=Due
 |Inception|- setup proj mgmt\\- init documentation\\- define scope\\- understand requirements\\- set priorities\\- assess & analyze risks\\- estimate schedule\\- get familiar with Roadster|- project plan\\- risk matrix\\- project mgmt infrastructure|SW01\\(25th Sept 2016)
-|Elab. 1\\**MS E1: Protocol Designs**|- write use cases\\- roughly design protocols (cluster,\\single & multi level HA, persistence,\\key distribution, OPC-UA HA interface)|- use cases\\- requirement spec (?)\\- protocol designs|SW03\\(9th Oct 2016)
+|Elab. 1\\**MS E1: Protocol Designs**|- write use cases\\- fundamental thoughts on testing\\- roughly design protocols (cluster,\\single & multi level HA, persistence,\\key distribution, OPC-UA HA interface)|- requirements & use cases\\- protocol designs|SW03\\(9th Oct 2016)
 |Elab. 2\\**MS E2: Prototypes**|- implement prototypes (cluster,\\single & multi level HA, persistence,\\secure socket communication, OPC-UA HA interface)|runnable prototypes|SW05\\(23rd Oct 2016)
 |Elab. 3|- revise risks\\- finish bulk of documentation\\- (reserve)|- updated risks\\- 80% of documentation\\- green light|SW06\\(30th Oct 2016)
 |Constr. 1\\**MS C1: Cluster**|- port to CZTop\\- cluster (refactor & integrate prototype)|runnable cluster functionality on top of CZTop\\|SW08\\(13th Nov 2016)
-|Constr. 2\\**MS C2: HA**|- refactor, integrate, and verify HA prototype\\- (reserve)|working HA functionality\\|SW10\\(27th Nov 2016)
+|Constr. 2\\**MS C2: HA**|- refactor, integrate, and verify HA prototypes\\- (reserve)|working HA functionality\\|SW10\\(27th Nov 2016)
 |Constr. 3\\**MS C3: Security**|- security (implement prototype, test)\\- OPC-UA HA (implement prototype, verify)|secure communication between nodes\\|SW12\\(11th Dec 2016)
 |Transit. 3|- polish documentation\\- write abstract\\- create poster\\- print documentation & burn CDs|complete handover of thesis|SW13\\(16th Dec 2016)
 |(reserve)|in case things go south||SW14\\(23rd Dec 2016)
