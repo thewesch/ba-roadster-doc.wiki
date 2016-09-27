@@ -11,6 +11,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * [Project Plan](#project-management)
 * [Task list - Project Boards](https://github.com/thewesch/ba-roadster-doc/projects)
 * [Meeting Minutes](#meeting-minutes)
+* [Time Tracking Reports](https://everhour.com/organizations/10879/reports)
 * [Project Documentation](https://github.com/thewesch/ba-roadster-doc/blob/master/main.pdf) (updated weekly)
 * [Code Repository](https://github.com/thewesch/roadster)
 * Continuous Integration: n/a
