@@ -8,7 +8,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * Members: Patrik Wenger, Manuel Schuler
 * [Problem Statement](https://github.com/thewesch/ba-roadster-doc/blob/master/task_description/task_description.pdf)
 * [Project Plan](#project-management)
-* [Task list](https://github.com/thewesch/ba-roadster-doc/projects/1)
+* [Task list - project boards](https://github.com/thewesch/ba-roadster-doc/projects)
 * [Meeting Minutes](#meeting-minutes)
 * [Project Documentation](https://github.com/thewesch/ba-roadster-doc/blob/master/main.pdf)
 * [Code Repository](https://github.com/thewesch/roadster)
