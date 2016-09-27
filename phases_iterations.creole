@@ -12,5 +12,5 @@ The following table describes all project phases and milestones.
 |Constr. 1\\**MS C1: Cluster**|- port to CZTop\\- cluster (refactor & integrate prototype)|runnable cluster functionality on top of CZTop\\|SW08\\(13th Nov 2016)
 |Constr. 2\\**MS C2: HA**|- refactor, integrate, and verify HA prototypes\\- (reserve)|working HA functionality\\|SW10\\(27th Nov 2016)
 |Constr. 3\\**MS C3: Security**|- security (implement prototype, test)\\- OPC-UA HA (implement prototype, verify)|secure communication between nodes\\|SW12\\(11th Dec 2016)
-|Transit. 3|- polish documentation\\- write abstract\\- create poster\\- print documentation & burn CDs|complete handover of thesis|SW13\\(16th Dec 2016)
+|Transit.\\**MS T: Delivery|- polish documentation\\- write abstract\\- create poster\\- print documentation & burn CDs|complete handover of thesis|SW13\\(16th Dec 2016)
 |(reserve)|in case things go south||SW14\\(23rd Dec 2016)
