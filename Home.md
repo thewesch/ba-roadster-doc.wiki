@@ -4,7 +4,8 @@ This repository is used for the bachelor thesis documentation, and managing issu
 
 # Project Information
 * Title: _Extending a SCADA Framework to Support High Availability_
-* Short title: _Roaster High Availability_
+* Short title: _Roaster High Availability_ (used as in documentation title page)
+* Abbreviation: _BA Roadster_
 * Members: Patrik Wenger, Manuel Schuler
 * [Problem Statement - Task Description](https://github.com/thewesch/ba-roadster-doc/blob/master/task_description/task_description.pdf)
 * [Project Plan](#project-management)
