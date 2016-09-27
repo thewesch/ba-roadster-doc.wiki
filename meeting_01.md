@@ -17,7 +17,7 @@ Date: September 27th, 2016
 * [ ] Roadster WebUI
 
 ## Agenda
-* phase planning
+* [phase planning](phases_iterations)
 * Risks: level of detail?
 * Review of documentation outlines
   - Is Scope what we agreed upon back in May?
