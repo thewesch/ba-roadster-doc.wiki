@@ -28,7 +28,8 @@ Date: September 27th, 2016
 * translate German network architecture labels to English ([#2](https://github.com/thewesch/ba-roadster-doc/issues/2))
 * plan protocols
 * finish documenting initial situation
-* finish polishing and integrating requirements into documentation
+* finish polishing and integrating requirements into documentation (either as such or as use cases)
+* start recording time digitally on Everhour
 
 ## Meeting Minutes
 
