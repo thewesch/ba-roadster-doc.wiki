@@ -9,6 +9,7 @@
 ## Problems
 
 ## Agenda
+* take a look at Everhour time tracking reports
 * CI required?
 
 ## Goals
