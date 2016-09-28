@@ -16,6 +16,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * [Code Repository](https://github.com/thewesch/roadster)
 * Continuous Integration: n/a
 * Presentation Slides (TODO)
+* [ProjectInformation - Guidelines](http://wiki.hsr.ch/FarhadMehta/wiki.cgi?ProjectInformation) (HSR wiki)
 
 ## Meeting Minutes
 * ([Template](agenda_template))
