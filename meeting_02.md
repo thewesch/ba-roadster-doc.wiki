@@ -4,15 +4,20 @@
 * wiki homepage
 * time tracking
 * document restructured
-* new documentation content (Initial situation, ZMQ, ...)
+* new documentation content (Initial situation, ZMQ, Scope (Motivation, Goals), Mgmt Summary, Methodology, ...)
 
 ## Problems
+* understanding the exact usage of the DIM
+  * can we really give each node its node in the DIM tree structure?
+  * otherwise we can't guarantee shared state to be consistent (total order)
 
 ## Agenda
 * take a look at Everhour time tracking reports
 * CI required?
 
 ## Goals
+* understanding DIM exactly
+* finish protocol designs
 
 ## Meeting Minutes
 
