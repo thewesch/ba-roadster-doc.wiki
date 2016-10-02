@@ -5,11 +5,13 @@
 * time tracking
 * document restructured
 * new documentation content (Initial situation, ZMQ, Scope (Motivation, Goals), Mgmt Summary, Methodology, ...)
+* partial fix for ba-roadster-app's bug
 
 ## Problems
 * understanding the exact usage of the DIM
   * can we really give each node its node in the DIM tree structure?
   * otherwise we can't guarantee shared state to be consistent (total order)
+* browser hangs when trying to log into ba-roadster-app
 
 ## Agenda
 * take a look at Everhour time tracking reports
