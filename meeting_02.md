@@ -16,6 +16,8 @@
 ## Agenda
 * take a look at Everhour time tracking reports
 * CI required?
+* technical discussion (ML w/o HA, ML-HA, SL-HA)
+* tips for testing distributed services?
 
 ## Goals
 * understanding DIM exactly
