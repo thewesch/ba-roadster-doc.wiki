@@ -18,7 +18,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * Presentation Slides (TODO)
 * [ProjectInformation - Guidelines](http://wiki.hsr.ch/FarhadMehta/wiki.cgi?ProjectInformation) (HSR wiki)
 
-## Meeting Minutes
+## Meetings
 * ([Template](agenda_template))
 * [Kickoff meeting](meeting_00)
 * [Meeting #1](meeting_01)
