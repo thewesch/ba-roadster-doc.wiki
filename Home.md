@@ -20,7 +20,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 
 ## Meetings
 * ([Template](meeting_template))
-* [Kickoff meeting](meeting_00)
+* [Kickoff meeting](meeting_00) (#0)
 * [Meeting #1](meeting_01)
 * [Meeting #2](meeting_02)
 * [Meeting #3](meeting_03)
