@@ -1,4 +1,5 @@
-# Meeting xx
+# Meeting #xx
+Date: XXXber XXth, 2016
 
 ## Progress
 
