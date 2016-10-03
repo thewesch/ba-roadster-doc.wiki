@@ -23,6 +23,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * [Kickoff meeting](meeting_00)
 * [Meeting #1](meeting_01)
 * [Meeting #2](meeting_02)
+* [Meeting #3](meeting_03)
 
 ## Project Management
 
