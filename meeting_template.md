@@ -6,6 +6,8 @@ Date: XXXber XXth, 2016
 ## Problems
 
 ## Agenda
+* risk recheck
+* project plan updates
 
 ## Goals
 
