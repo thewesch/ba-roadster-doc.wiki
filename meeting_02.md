@@ -1,4 +1,5 @@
 # Meeting #2
+Date: October 3rd, 2016
 
 ## Progress
 * wiki homepage
