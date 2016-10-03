@@ -4,9 +4,9 @@ Date: September 27th, 2016
 ## Progress
 * [x] Roadster example app with more architecture documentation (thanks to Andy)
 * [x] Gather exact requirements
-  - [ ] polish and integrate into documentation
-* [ ] Document initial situation
-  - [ ] what's Roadster, its goals, its architecture, ...
+  - [x] polish and integrate into documentation
+* [x] Document initial situation
+  - [x] what's Roadster, its goals, its architecture, ...
   - [x] diagrams of Roadster
 * [x] Roadster test suite running
 * [x] Risk analysis
