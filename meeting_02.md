@@ -29,5 +29,14 @@ Date: October 3rd, 2016
 Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 
 ### Findings
+* send agenda as mail (copy/pasted) to prof, the evening before, or 24h before in case there's something significant to prepare for
+* time tracking: aim for +/- 10% (but just log all the time to create representative statistics)
+* test only our contributions, not already tested code like the ZMQ library or the Roadster framework (of course)
+
 
 ### Pending
+* [x] Everhour: merge projects
+* testing:
+  * [ ] think about a possible CI solution
+  * otherwise test manually at end of iterations
+* [ ] write Scope->Goals in retrospective, more concrete (impossible goals turned down as such), with difference to original goals (in Task Description)
