@@ -19,7 +19,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * [ProjectInformation - Guidelines](http://wiki.hsr.ch/FarhadMehta/wiki.cgi?ProjectInformation) (HSR wiki)
 
 ## Meetings
-* ([Template](agenda_template))
+* ([Template](meeting_template))
 * [Kickoff meeting](meeting_00)
 * [Meeting #1](meeting_01)
 * [Meeting #2](meeting_02)
