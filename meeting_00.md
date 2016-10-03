@@ -46,5 +46,5 @@ Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 * [x] grant Prof. Mehta access to infrastructure tools (thewesch github, trello)
 * [x] order VM
 * [x] setup Github organization with private repos for development
-* [ ] check Prof. Mehta's info page about BAs
-* [ ] setup project management infrastructure
+* [x] check Prof. Mehta's info page about BAs
+* [x] setup project management infrastructure
