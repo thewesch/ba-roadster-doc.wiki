@@ -1,4 +1,5 @@
-# Kickoff Meeting: Sept 20, 2016
+# Kickoff Meeting
+Date: September 20th, 2016
 
 ## Agenda
 
