@@ -9,6 +9,7 @@ Date: Octoberber 18th, 2016 (FIXME)
 * **technical discussion** of state and problems
 * risk recheck
 * project plan updates
+* which risk matrix version is in the final documentation?
 
 ## Goals
 
