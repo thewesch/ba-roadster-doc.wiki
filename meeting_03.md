@@ -1,9 +1,13 @@
 # Meeting #03
-Date: Octoberber 18th, 2016 (FIXME)
+Date: Octoberber 18th, 2016
 
 ## Progress
+* second client meeting
+  * new, simplified requirements (especially HA)
+  * requirements as Gherkin features
 
 ## Problems
+* used 1 week reserve due to requirement adjustment
 
 ## Agenda
 * **technical discussion** of state and problems
@@ -14,6 +18,7 @@ Date: Octoberber 18th, 2016 (FIXME)
 * standards where one is required to pay for the actual documents, are links to wikipedia okay? otherwise they're "inacessible" links
 
 ## Goals
+* start with prototypes
 
 ## Meeting Minutes
 
