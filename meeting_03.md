@@ -32,4 +32,4 @@ Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 * Reference to a book, manual or secondary litural (in case std. isn't accessible)
 
 ### Pending
-* [ ] main.pdf: Send Prof. Mehta a mail with the documentation as attachement
+* [ ] main.pdf: Send Prof. Mehta a mail with the documentation as an attachement
