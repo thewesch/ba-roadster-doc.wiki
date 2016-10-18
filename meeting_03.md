@@ -25,5 +25,11 @@ Date: Octoberber 18th, 2016
 Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 
 ### Findings
+* Which risk matrix version should stay on the doc: the first version one and if we have pending risks the last one 
+* "Zwischenpräsentation" (40/50min): 25min Q/A + 20min presentation which includes
+  * what happend until now
+  * what still needs to be done
+* Reference to a book, manual or secondary litural (in case std. isn't accessible)
 
 ### Pending
+* [ ] main.pdf: Send Prof. Mehta a mail with the documentation as attachement
