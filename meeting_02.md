@@ -37,6 +37,6 @@ Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
 ### Pending
 * [x] Everhour: merge projects
 * testing:
-  * [ ] think about a possible CI solution
+  * [x] think about a possible CI solution
   * otherwise test manually at end of iterations
-* [ ] write Scope->Goals in retrospective, more concrete (impossible goals turned down as such), with difference to original goals (in Task Description)
+* [x] write Scope->Goals in retrospective, more concrete (impossible goals turned down as such), with difference to original goals (in Task Description)
