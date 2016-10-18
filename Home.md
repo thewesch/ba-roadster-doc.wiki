@@ -27,5 +27,5 @@ This repository is used for the bachelor thesis documentation, and managing issu
 
 ## Project Management
 
-* [Phase and Iterations](phases_iterations)
-* [Risks](risks)
+* [Phase and Iterations](phases_iterations) (**Important**: Moved to document. Make no changes.)
+* [Risks](risks) (**Important**: Moved to document. Make no changes.)
