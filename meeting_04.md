@@ -11,12 +11,12 @@ Date: October 25th, 2016
 * understanding Roadster
 
 ## Agenda
-* feedback about documentation
+* documentation feedback
 * risk recheck
 * project plan updates
 
 ## Goals
-* understanding Roadster (another meeting with Andy)
+* understanding Roadster (another meeting with Andy on Oct 25th)
 * implement all prototypes
 * implement more system tests
 
