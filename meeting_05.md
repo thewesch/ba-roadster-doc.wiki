@@ -22,10 +22,12 @@ Date: November 10th, 2016
 * Project plan updates
 
 ## Goals
-* Message routing
 * Construction phase:
   - Refactoring
   - Verification
+  - Complete DIM replication
+  - Implement message routing
+  - Complete high availability
 * Make documentation more readable
 
 ## Meeting Minutes
