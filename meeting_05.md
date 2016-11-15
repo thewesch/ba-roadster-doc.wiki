@@ -32,8 +32,12 @@ Date: November 10th, 2016
 
 ## Meeting Minutes
 
-Attendees: Manuel Schuler, Prof. Mehta, Patrik Wenger
+Attendees: Manuel Schuler, Prof. Mehta
 
 ### Findings
+* risks minimization has been discussed
+* vector timings (e.g. Lamport Clock)
 
 ### Pending
+* presentation
+* construction
