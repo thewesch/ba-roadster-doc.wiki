@@ -26,6 +26,7 @@ This repository is used for the bachelor thesis documentation, and managing issu
 * [Meeting #3](meeting_03)
 * [Meeting #4](meeting_04)
 * [Meeting #5](meeting_05)
+* [Meeting #6](meeting_06) (Interim presentation)
 
 ## Project Management
 
